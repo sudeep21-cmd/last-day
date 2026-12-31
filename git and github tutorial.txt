@@ -1,0 +1,51 @@
+Git and GitHub Documentation
+What is git ?
+What is GitHub ?
+History of Git ?
+Difference between  centralize anf distributed system
+
+
+
+
+
+
+git --version
+
+git config --global user.name "userane "
+git config --global user.email "email address"
+
+git init
+git status 
+git add filename / git add .
+git commit -m "massage"
+git log  /   git log --oneline
+
+
+git branch
+git branch name 
+git switch branch name 
+git merge branch name 
+git branch -d branch name 
+
+
+
+
+git stash
+git stash pop
+
+git restore --filename
+
+
+
+
+git tag a- version number -m "massage" 
+git tag version number
+
+
+git rebase main
+
+git clone repository address(link)
+git push origin main
+git pull origin main
+
+
